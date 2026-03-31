@@ -9,7 +9,7 @@ theme: parchment
 
 
 <!--Librerias-->
-
+## Librerias
 ```js
 import * as L from "npm:leaflet";
 ```
@@ -17,7 +17,7 @@ import * as L from "npm:leaflet";
 import * as aq from "npm:arquero";
 ```
 <!--Funcion para leer datos-->
- 
+ ## Funcion para leer datos
 ```js
 async function readData(year)
 {
@@ -49,6 +49,7 @@ function selectData(data) {
               
 }
 ```
+## Traducir sectores industriales
 ```js
 const traduccionesSectores = {
   "Chemicals": "Químicos",
@@ -80,7 +81,7 @@ const dataTraducida = data.derive({
 });
 ```
 <!-- Funcion de histograma-->
-
+## Funcion histograma
 ```js
 function plotHistogram(data, variable, cantidad, width) {
   const dataAgrupada = data
@@ -134,6 +135,7 @@ const data = selectData(datosCrudos)
 <br>
 
 <!-- Funcion para generar mapa-->
+## Funcion para generar mapa
 ```js
 function renderMap()
 {
@@ -268,6 +270,7 @@ if (showLegend.includes("Leyenda")) {
 }
 ```
 <!-- Sliders y checkbox-->
+## Sliders y checkbox
 
 ```js
 const ano = view(Inputs.range([1987,2024],{value:10,step:1,label:"Año"}))
@@ -309,6 +312,7 @@ const porcentaje = summary.total > 0
 ```
 
 <!-- Estilos de css para los bloques-->
+## Estilos de css para bloques
 ```js
 html`<style>
 /* Fondo general inspirado en la imagen */
@@ -368,7 +372,7 @@ svg {
 </style>`
 ```
 <!--- display-->
-
+## Display
 ```js
 
 const dashboard = html`
